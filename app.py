@@ -79,8 +79,7 @@ def prepare_data(raw):
 
 @st.cache_data
 def load_default():
-    file_path = Path(__file__).parent / "data" / "Final_Student_Report.csv"
-    return pd.read_csv(file_path)
+    file_path = Path(__file__).parent / "Final_Student_Report.csv"
 
 with st.sidebar:
     st.title("⚙️ Dashboard Controls")
