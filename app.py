@@ -13,7 +13,39 @@ st.set_page_config(
 
 # ---------- Theme / styling ----------
 st.markdown("""
-<style>
+/* Professional dashboard styling */
+h1, h2, h3 {
+    font-weight: 700 !important;
+    letter-spacing: -0.5px;
+}
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        rgba(35, 80, 160, 0.16),
+        rgba(120, 70, 190, 0.14)
+    );
+    border: 1px solid rgba(120, 140, 190, 0.3);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+}
+
+[data-testid="stPlotlyChart"] {
+    border: 1px solid rgba(120, 140, 190, 0.2);
+    border-radius: 14px;
+    padding: 8px;
+}
+
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+}
+
+.block-container {
+    max-width: 1400px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}<style>
     .block-container {padding-top: 1.6rem; padding-bottom: 2rem;}
     [data-testid="stMetric"] {
         background: linear-gradient(135deg, rgba(45,95,190,.12), rgba(120,75,190,.10));
